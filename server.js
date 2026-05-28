@@ -14,9 +14,7 @@ app.use(cors());
 // DATABASE CONNECTION
 // ============================
 
-mongoose.connect(
-    "mongodb://localhost:27017/backenddb"
-)
+mongoose.connect(process.env.MONGO_URI)
 .then(() => {
     console.log("MongoDB connected");
 })
@@ -26,12 +24,8 @@ mongoose.connect(
 
 
 // ============================
-// SECRET KEY
+// SECRET KEY in .env
 // ============================
-
-const SECRET_KEY =
-    "supersecretkey";
-
 
 // ============================
 // REFRESH TOKEN STORAGE
