@@ -22,11 +22,6 @@ mongoose.connect(process.env.MONGO_URI)
     console.log(err);
 });
 
-
-// ============================
-// SECRET KEY in .env
-// ============================
-
 // ============================
 // REFRESH TOKEN STORAGE
 // ============================
