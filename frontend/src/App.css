@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:
+    linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #111827
+    );
+
+    min-height:100vh;
+}
+
+.main{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.glass{
+
+    width:100%;
+    max-width:700px;
+
+    background:
+    rgba(255,255,255,0.08);
+
+    border:
+    1px solid rgba(255,255,255,0.1);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    color:white;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,0.5);
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.profile{
+    background:#2563eb;
+    padding:10px 16px;
+    border-radius:30px;
+    font-size:14px;
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    outline:none;
+
+    background:
+    rgba(255,255,255,0.1);
+
+    color:white;
+
+    font-size:16px;
+}
+
+textarea{
+    min-height:140px;
+    resize:none;
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#cbd5e1;
+}
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    margin-bottom:10px;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+.logout{
+    background:#dc2626;
+}
+
+.notes{
+    margin-top:25px;
+}
+
+.note{
+
+    background:
+    rgba(255,255,255,0.07);
+
+    border:
+    1px solid rgba(255,255,255,0.1);
+
+    padding:20px;
+
+    border-radius:18px;
+
+    margin-bottom:20px;
+}
+
+.note h2{
+    margin-bottom:12px;
+}
+
+.note p{
+    color:#d1d5db;
+    line-height:1.6;
+}
+
+.actions{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.edit{
+    background:#059669;
+}
+
+.delete{
+    background:#dc2626;
+}
+
+.switch{
+    text-align:center;
+    margin-top:10px;
+    cursor:pointer;
+    color:#93c5fd;
+}
